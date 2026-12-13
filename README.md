@@ -109,6 +109,7 @@
 | ♻️ **AI-Based Smart Waste Segregation System** | IoT · AI · Hardware Integration | 2nd Place – Inter-College IoT Competition · Real-time AI waste classification |
 | 🛡️ **ML-Based Malicious Android App Detection** | Python · Machine Learning · Scikit-learn | Behavioural pattern analysis · Academic security research · Pantech certified |
 | 🏷️ **[QR Lost Tag](https://github.com/Subhashini-Anbalagan/qr_lost_tag)** | PHP · MySQL · HTML · CSS · JavaScript · XAMPP | Anonymous finder-to-owner messaging via unique QR stickers · SaaS dashboard · animated QR mascot |
+| 🌿 **[EcoTrack AI](https://github.com/Subhashini-Anbalagan/carbon-tracker)** | React · TypeScript · Vite · Tailwind · Firebase · Gemini AI | Live carbon footprint tracking · Gemini eco tips · 27/27 tests passing |
 
 ---
 
