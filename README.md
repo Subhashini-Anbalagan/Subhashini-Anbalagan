@@ -105,7 +105,7 @@
 
 | Project | Tech Stack | Highlights |
 |:---|:---|:---|
-| 🤖 **AI-Powered Resume Screening System** | Java · Spring Boot · React.js · NLP · PostgreSQL | End-to-end hiring automation · NLP resume parsing · Recruiter dashboard |
+| 🤖 **[AI-Powered Resume Screening System](https://github.com/Subhashini-Anbalagan/ai-resume-screening-system)** | Java · Spring Boot · React.js · NLP · PostgreSQL | End-to-end hiring automation · NLP resume parsing · Recruiter dashboard |
 | ♻️ **AI-Based Smart Waste Segregation System** | IoT · AI · Hardware Integration | 2nd Place – Inter-College IoT Competition · Real-time AI waste classification |
 | 🛡️ **ML-Based Malicious Android App Detection** | Python · Machine Learning · Scikit-learn | Behavioural pattern analysis · Academic security research · Pantech certified |
 | 🏷️ **[QR Lost Tag](https://github.com/Subhashini-Anbalagan/qr_lost_tag)** | PHP · MySQL · HTML · CSS · JavaScript · XAMPP | Anonymous finder-to-owner messaging via unique QR stickers · SaaS dashboard · animated QR mascot |
