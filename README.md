@@ -110,6 +110,7 @@
 | 🛡️ **ML-Based Malicious Android App Detection** | Python · Machine Learning · Scikit-learn | Behavioural pattern analysis · Academic security research · Pantech certified |
 | 🏷️ **[QR Lost Tag](https://github.com/Subhashini-Anbalagan/qr_lost_tag)** | PHP · MySQL · HTML · CSS · JavaScript · XAMPP | Anonymous finder-to-owner messaging via unique QR stickers · SaaS dashboard · animated QR mascot |
 | 🌿 **[EcoTrack AI](https://github.com/Subhashini-Anbalagan/carbon-tracker)** | React · TypeScript · Vite · Tailwind · Firebase · Gemini AI | Live carbon footprint tracking · Gemini eco tips · 27/27 tests passing |
+| ✋ **[HANDZY – Zero-Touch Gesture Game](https://github.com/Subhashini-Anbalagan/zero-based-guester)** | JavaScript · Node.js · Express · MediaPipe | Real-time hand gesture Rock-Paper-Scissors · AI opponent · score leaderboard |
 
 ---
 
