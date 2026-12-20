@@ -8,10 +8,7 @@
 
 <img src="./about.svg" width="100%" alt="About Subhashini"/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Subhashini-Anbalagan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d151c&title_color=35e065&text_color=c9d1d9&icon_color=35e065&include_all_commits=true&count_private=true" width="49%" alt="Live GitHub stats — commits, pull requests, stars"/>
-  <img src="https://streak-stats.demolab.com?user=Subhashini-Anbalagan&theme=tokyonight&hide_border=true&background=0d151c" width="49%" alt="Live GitHub streak"/>
-</p>
+<img src="./stats.svg" width="100%" alt="93 commits, 1 pull request, 6 stars, 3 day best streak"/>
 
 <img src="./heading-projects.svg" width="100%" alt="Projects"/>
 
