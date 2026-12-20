@@ -32,14 +32,4 @@
 <img src="./tech-stack.svg" width="100%" alt="Tech Stack — Languages: Java, TypeScript, JavaScript, PHP, C#, Python, SQL. Frameworks: Spring Boot, React, ASP.NET Core, Node.js. Databases: MySQL, PostgreSQL, Firebase, MongoDB. Tools: Git, GitHub, VS Code"/>
 </p>
 
-<img src="./heading-activity.svg" width="100%" alt="Activity"/>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/35e065/Subhashini-Anbalagan" width="92%" alt="Live GitHub contribution chart"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Subhashini-Anbalagan&theme=tokyonight&hide_border=true&background=151e24" alt="Live GitHub streak"/>
-</p>
-
 <p>Pixel Studio</p>
